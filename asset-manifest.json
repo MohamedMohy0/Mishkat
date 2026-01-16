@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Mishkat/static/css/main.66486682.css",
+    "main.js": "/Mishkat/static/js/main.99b5d1a8.js",
+    "index.html": "/Mishkat/index.html",
+    "main.66486682.css.map": "/Mishkat/static/css/main.66486682.css.map",
+    "main.99b5d1a8.js.map": "/Mishkat/static/js/main.99b5d1a8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.66486682.css",
+    "static/js/main.99b5d1a8.js"
+  ]
+}
